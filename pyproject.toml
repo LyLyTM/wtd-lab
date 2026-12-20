@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wtd-lab"
+version = "0.1.0"
+description = "Exact small-scale simulation of planar well-totally-dominated graphs with total domination number two (arXiv:2612.27999)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["wtd_lab"]
